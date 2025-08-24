@@ -1,1 +1,1 @@
-Welcome to the dropbear wiki!
+This is the wiki/documentation for all the functions in the Rhai scripting language attached with the Eucalyptus editor. 
