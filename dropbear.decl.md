@@ -14,7 +14,7 @@ the engine to load the classes by its tag (for both the JVM and Native targets).
 have different loading behaviours, which is why you would see `@CName("dropbear_load")` and `@CName("dropbear_update")`
 and `@CName("dropbear_destroy")` in native generated code, but only see a ScriptRegistry in the JVM generated code.
 
-## You still answer my question
+## You still haven't answered my question
 
 Ah yes, my bad. When running on the JVM, the engine is required to provide some sort of path. It is hard to figure out
 where the domain.package package may be, so it just generates in one centralised location: `com.dropbear.decl`.
