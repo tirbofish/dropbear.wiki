@@ -1,5 +1,3 @@
-# Debugging your game
-
 There is an issue while you are developing your game such as your code is
 a bit funky, and you cannot seem to point it out yourself. Well there is no 
 need to fret. The eucalyptus-editor has a `jdb` enabled. 
